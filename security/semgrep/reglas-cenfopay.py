@@ -76,3 +76,7 @@ API_TOKEN_ENV = "API_TOKEN"
 CLAVE_BD = os.getenv("DB_PASSWORD", "CenfoPay#2026")
 # ok: cenfopay-secreto-embebido
 CLAVE_BD_SEGURA = os.getenv("DB_PASSWORD")
+
+
+# ok: cenfopay-secreto-embebido
+MODO_SECRETOS = os.getenv("SECRETS_PROVIDER", "entorno")
